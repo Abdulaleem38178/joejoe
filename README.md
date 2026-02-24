@@ -1,2 +1,4 @@
 # joejoe
-Based forthcoming technicality 
+Based forthcoming technicality. 
+God is great.
+No one does it better than him.
